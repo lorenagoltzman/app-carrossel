@@ -1,0 +1,9 @@
+import { View, Text } from "react-native";
+
+export default function TabTwoScreen() {
+  return (
+    <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
+      <Text>Segunda tela</Text>
+    </View>
+  );
+}
